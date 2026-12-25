@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+
+<suite name="SDET Framework Suite" verbose="1">
+    <listeners>
+        <listener class-name=
+                          "com.sdet.listeners.extentReportListeners"/>
+    </listeners>
+
+    <test name="Smoke Suite">
+        <groups>
+            <run>
+                <include name="smoke"/>
+            </run>
+        </groups>
+        <classes>
+            <class name="com.sdet.pages.loginTests"/>
+            <class name="com.sdet.pages.endToEndTest"/>
+            <class name="com.sdet.pages.advanceinteraction.advancedinteractiontest"></class>
+        </classes>
+    </test>
+
+    <test name="Regression Suite">
+        <groups>
+            <run>
+                <include name="regression"/>
+            </run>
+        </groups>
+        <classes>
+            <class name="com.sdet.pages.loginTests"/>
+            <class name="com.sdet.pages.endToEndTest"/>
+            <class name="com.sdet.pages.advanceinteraction.advancedinteractiontest"></class>
+            <!--<class name="com.sdet.pages.dataDrivenPomTest"/>-->
+        </classes>
+    </test>
+
+</suite>
