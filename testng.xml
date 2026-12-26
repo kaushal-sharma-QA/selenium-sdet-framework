@@ -7,7 +7,7 @@
                           "com.sdet.listeners.extentReportListeners"/>
     </listeners>
 
-    <test name="Smoke Suite">
+    <test name="Smoke Suite Scenario ">
         <groups>
             <run>
                 <include name="smoke"/>
@@ -20,7 +20,7 @@
         </classes>
     </test>
 
-    <test name="Regression Suite">
+    <test name="Regression Suite scenarios ">
         <groups>
             <run>
                 <include name="regression"/>
