@@ -125,7 +125,7 @@ public class endToEndTest extends baseTest {
         System.out.println(" --- on Secure page --- " );
 
         System.out.println(" flash message is : " +Secureformpage.getflashMessage());
-        System.out.println(" Heading is : "+ Secureformpage.getHeadingText());
+        //System.out.println(" Heading is : "+ Secureformpage.getHeadingText());
 
         formPage Backtoform = Secureformpage.logoutPage();
 
