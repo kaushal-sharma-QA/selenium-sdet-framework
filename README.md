@@ -31,3 +31,4 @@ testng.xml                        suite definition
 
 ## Author
 Kaushal Kishor Sharma
+CI: Jenkins polls GitHub every 5 minutes and runs mvn clean test.
